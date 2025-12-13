@@ -126,8 +126,8 @@ export const AboutSection = () => {
                 asChild
               >
                 <Link
-                  download="Misbahur_Rahman_Full_Stack_Developer"
-                  href="/assets/file/Misbahur_Rahman_Full_Stack_Developer.pdf"
+                  download="Misbahur_Rahman_Full_Stack_Developer.pdf"
+                  href="/assets/file/misbahur-rahman-full-stack-developer.pdf"
                   target="_blank"
                 >
                   <span>Resume</span>

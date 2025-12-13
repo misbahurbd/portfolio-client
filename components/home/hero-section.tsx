@@ -1,22 +1,22 @@
-"use client"
+"use client";
 
-import { motion, useInView } from "framer-motion"
-import { Button } from "../ui/button"
-import Link from "next/link"
-import { useRef } from "react"
-import Image from "next/image"
+import { motion, useInView } from "framer-motion";
+import { Button } from "../ui/button";
+import Link from "next/link";
+import { useRef } from "react";
+import Image from "next/image";
 import {
   fadeUpVariants,
   slideRightVariants,
   textUpVariants,
   zoomInVariants,
-} from "@/constant/motion"
-import { LuDownload } from "react-icons/lu"
-import { socialLinks } from "@/constant/base"
+} from "@/constant/motion";
+import { LuDownload } from "react-icons/lu";
+import { socialLinks } from "@/constant/base";
 
 export const HeroSection = () => {
-  const heroSec = useRef(null)
-  const isInView = useInView(heroSec, { once: true, amount: 0.5 })
+  const heroSec = useRef(null);
+  const isInView = useInView(heroSec, { once: true, amount: 0.5 });
 
   return (
     <section
@@ -98,8 +98,8 @@ export const HeroSection = () => {
                 >
                   <Button asChild>
                     <Link
-                      download="Misbahur_Rahman_Full_Stack_Developer"
-                      href="/assets/file/Misbahur_Rahman_Full_Stack_Developer.pdf"
+                      download="Misbahur_Rahman_Full_Stack_Developer.pdf"
+                      href="/assets/file/misbahur-rahman-full-stack-developer.pdf"
                       target="_blank"
                     >
                       <span className="mr-2">Resume</span>
@@ -116,15 +116,8 @@ export const HeroSection = () => {
                       animate={isInView ? "show" : "hidden"}
                       custom={i + 6}
                     >
-                      <Button
-                        size="icon"
-                        variant="social"
-                        asChild
-                      >
-                        <Link
-                          href={acc.link}
-                          target="_blank"
-                        >
+                      <Button size="icon" variant="social" asChild>
+                        <Link href={acc.link} target="_blank">
                           <acc.icon className="size-4" />
                         </Link>
                       </Button>
@@ -137,5 +130,5 @@ export const HeroSection = () => {
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
